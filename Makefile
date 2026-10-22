@@ -19,8 +19,13 @@
 #
 SHELL := /bin/bash
 
+<<<<<<< HEAD
 PLUGIN_VERSION := 1.0.1
 PLUGIN_CHART_VERSION := 1.0.1
+=======
+PLUGIN_VERSION := 1.1.0
+PLUGIN_CHART_VERSION := 1.1.0
+>>>>>>> 49db84e (chore: Init 1.1.0 as next version)
 PLUGIN_NAME := camel-dashboard-console
 PLUGIN_NAMESPACE := camel-dashboard
 PLUGIN_IMAGE := quay.io/camel-tooling/camel-dashboard-console

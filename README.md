@@ -14,7 +14,11 @@
 This project provides a [console plugin](https://github.com/openshift/console/tree/master/frontend/packages/console-dynamic-plugin-sdk) for [Camel](https://camel.apache.org).
 The project is created using [openshift console plugin template](https://github.com/openshift/console-plugin-template)
 
+<<<<<<< HEAD
 **Current version: 1.0.1**
+=======
+**Current version: 1.1.0**
+>>>>>>> 49db84e (chore: Init 1.1.0 as next version)
 
 It requires:
 * OpenShift 4.22
@@ -63,7 +67,11 @@ podman build -t quay.io/camel-tooling/camel-dashboard-console:latest .
 podman push quay.io/camel-tooling/camel-dashboard-console:latest
 ```
 
+<<<<<<< HEAD
 **Note**: The image `quay.io/camel-tooling/camel-dashboard-console:1.0.1` is published so it can be pulled instead.
+=======
+**Note**: The image `quay.io/camel-tooling/camel-dashboard-console:1.1.0` is published so it can be pulled instead.
+>>>>>>> 49db84e (chore: Init 1.1.0 as next version)
 
 ### Deploying the plugin using Helm
 
